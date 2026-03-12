@@ -1,5 +1,5 @@
 import sys
-import num as np
+import numpy as np
 
 def read_matrix(name):
     """Lee una matriz de la entrada estándar.
